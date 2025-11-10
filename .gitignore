@@ -1,0 +1,11 @@
+*.pyc
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.env
+.vscode/
+.idea/
